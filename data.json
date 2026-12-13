@@ -6,9 +6,9 @@
     "lon": 13.4189,
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
-    "temperature": "-8°C",
-    "last_update": "2026-12-12 23:46",
-    "weather": "☀️ Klart",
+    "temperature": "-4°C",
+    "last_update": "2026-12-13 12:14",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -20,25 +20,25 @@
         "2026-12-19"
       ],
       "max_temp": [
-        -4.3,
-        -3.1,
+        -3.9,
+        -2.5,
         4.2,
         5.5,
-        4.8,
-        3.0,
-        3.0
+        4.6,
+        4.0,
+        3.5
       ],
       "min_temp": [
-        -9.2,
-        -6.2,
-        -4.2,
-        2.8,
-        1.9,
-        1.2,
-        1.7
+        -8.4,
+        -6.1,
+        -2.5,
+        3.0,
+        2.6,
+        1.5,
+        1.1
       ]
     },
-    "ai_summary": "(idag): Ikväll kommer spåret pistas om för klassiskt och fristil inför söndagens skidåkning. Spårets längd ca 3 km. Spåret startar och vänder på bortre änden av stadion pga snöproduktion på del av stadion.\n\n(1 dagar sedan): Imorgon, lördagen den 12 december erbjuder vi ca 3 km skidåkning för klassiskt och fristil. Preparering kommer ske under natten till lördag. Spåren börjar i bortre änden av stadion då det pågår snöproduktion på del av stadion,",
+    "ai_summary": "(idag): Nypistat för klassiskt och fristil inför idag söndag. Spårets längd ca 3 km\n\n(idag): Ikväll kommer spåret pistas om för klassiskt och fristil inför söndagens skidåkning. Spårets längd ca 3 km. Spåret startar och vänder på bortre änden av stadion pga snöproduktion på del av stadion.",
     "official_url": "https://www.ulricehamn.se/uppleva-och-gora/bad-idrott-och-friluftsliv/hallar-och-idrottsanlaggningar/lassalyckan---centrum-for-idrott-och-friluftsliv/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/ulricehamn/lassalyckans-skidstadion",
     "webcam_url": "https://www.ipcamlive.com/66f2c680aac9d",
@@ -53,14 +53,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
+        "date": "2026-12-13T04:04:53.000Z",
+        "days_ago": 0,
+        "text": "Nypistat för klassiskt och fristil inför idag söndag. Spårets längd ca 3 km"
+      },
+      {
         "date": "2026-12-12T17:54:34.000Z",
         "days_ago": 0,
         "text": "Ikväll kommer spåret pistas om för klassiskt och fristil inför söndagens skidåkning. Spårets längd ca 3 km. Spåret startar och vänder på bortre änden av stadion pga snöproduktion på del av stadion."
-      },
-      {
-        "date": "2026-12-11T20:18:03.000Z",
-        "days_ago": 1,
-        "text": "Imorgon, lördagen den 12 december erbjuder vi ca 3 km skidåkning för klassiskt och fristil. Preparering kommer ske under natten till lördag. Spåren börjar i bortre änden av stadion då det pågår snöproduktion på del av stadion,"
       }
     ]
   },
@@ -71,9 +71,9 @@
     "lon": 12.307,
     "status": "Stängt",
     "snow_depth": "1 cm",
-    "temperature": "-10°C",
-    "last_update": "2026-12-12 23:46",
-    "weather": "☀️ Klart",
+    "temperature": "-6°C",
+    "last_update": "2026-12-13 12:14",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -85,22 +85,22 @@
         "2026-12-19"
       ],
       "max_temp": [
-        -4.5,
-        -2.6,
-        5.5,
-        6.8,
-        6.0,
-        4.2,
-        4.5
+        -5.8,
+        -1.7,
+        5.1,
+        6.9,
+        5.7,
+        6.1,
+        5.4
       ],
       "min_temp": [
-        -11.0,
-        -7.6,
-        -2.3,
-        4.6,
+        -13.1,
+        -9.3,
+        -1.7,
+        4.5,
+        4.1,
         2.8,
-        2.7,
-        3.0
+        1.5
       ]
     },
     "ai_summary": "Sammanfattning: Du kan hjälpa andra skidåkare genom att skapa en rapport för Landvetter Landehofstugan.",
@@ -123,8 +123,8 @@
     "status": "Öppet",
     "snow_depth": "Konstsnö",
     "temperature": "-4°C",
-    "last_update": "2026-12-12 23:46",
-    "weather": "☀️ Klart",
+    "last_update": "2026-12-13 12:15",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -136,22 +136,22 @@
         "2026-12-19"
       ],
       "max_temp": [
-        -2.8,
-        -0.8,
-        6.6,
+        -4.2,
+        0.2,
+        6.2,
+        7.3,
+        6.2,
         7.2,
-        6.5,
-        4.9,
-        5.5
+        6.0
       ],
       "min_temp": [
-        -8.0,
-        -5.0,
-        -1.8,
+        -8.5,
+        -6.0,
+        0.2,
         5.1,
-        3.6,
-        3.3,
-        3.3
+        4.8,
+        3.9,
+        2.3
       ]
     },
     "ai_summary": "Sammanfattning: Du kan hjälpa andra skidåkare genom att skapa en rapport för Skidome.",
@@ -176,9 +176,9 @@
     "lon": 13.8347,
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
-    "temperature": "-6°C",
-    "last_update": "2026-12-12 23:47",
-    "weather": "☀️ Klart",
+    "temperature": "-4°C",
+    "last_update": "2026-12-13 12:15",
+    "weather": "⛅ Halvklart",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -190,25 +190,25 @@
         "2026-12-19"
       ],
       "max_temp": [
-        -4.5,
-        -2.5,
-        4.8,
+        -4.1,
+        -2.9,
+        4.6,
         6.4,
-        5.8,
-        4.4,
-        4.1
+        5.9,
+        5.3,
+        5.2
       ],
       "min_temp": [
-        -7.8,
-        -6.1,
-        -3.3,
-        3.1,
-        2.6,
-        1.7,
-        1.9
+        -6.6,
+        -5.9,
+        -2.9,
+        3.0,
+        3.5,
+        3.0,
+        2.2
       ]
     },
-    "ai_summary": "(2 dagar sedan): Blanka, hårda och snabba spår. Bra stavfäste och spårprofil överlag. Lite grus på några ställen men helt OK. Passa på!\n\n(3 dagar sedan): Nu äntligen kommer minusgraderna till Billingen. Från och med fredag 11 december stänger vi anläggningen till förmån för snö tillverkning. Vi återkommer när vi öppnar igen, håll utkik.",
+    "ai_summary": "(3 dagar sedan): Blanka, hårda och snabba spår. Bra stavfäste och spårprofil överlag. Lite grus på några ställen men helt OK. Passa på!\n\n(3 dagar sedan): Nu äntligen kommer minusgraderna till Billingen. Från och med fredag 11 december stänger vi anläggningen till förmån för snö tillverkning. Vi återkommer när vi öppnar igen, håll utkik.",
     "official_url": "https://billingenskovde.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/skovde/billingen-skovde",
     "webcam_url": "https://webcam.billingen.se/",
@@ -224,7 +224,7 @@
     "ai_comments": [
       {
         "date": "2026-12-10T10:53:19.000Z",
-        "days_ago": 2,
+        "days_ago": 3,
         "text": "Blanka, hårda och snabba spår. Bra stavfäste och spårprofil överlag. Lite grus på några ställen men helt OK. Passa på!"
       },
       {
@@ -241,9 +241,9 @@
     "lon": 12.9401,
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
-    "temperature": "-7°C",
-    "last_update": "2026-12-12 23:47",
-    "weather": "☀️ Klart",
+    "temperature": "-4°C",
+    "last_update": "2026-12-13 12:15",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -256,21 +256,21 @@
       ],
       "max_temp": [
         -3.7,
-        -2.5,
-        4.3,
-        6.0,
-        5.3,
-        3.5,
-        3.5
+        -1.7,
+        4.2,
+        6.1,
+        5.1,
+        4.6,
+        4.0
       ],
       "min_temp": [
-        -8.0,
-        -5.9,
-        -3.7,
-        3.2,
-        2.5,
-        1.7,
-        2.2
+        -7.6,
+        -6.2,
+        -1.7,
+        3.0,
+        3.1,
+        1.3,
+        1.1
       ]
     },
     "ai_summary": "(idag): Spåren preparerade nu ikväll, ca 1450 m. Välkomna!\n\n(idag): Finfina spår och skatebädd på stadion! Mycket snöproduktion igång men inget som stör i spåren.",
@@ -306,9 +306,9 @@
     "lon": 12.915,
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
-    "temperature": "-8°C",
-    "last_update": "2026-12-12 23:47",
-    "weather": "☀️ Klart",
+    "temperature": "-5°C",
+    "last_update": "2026-12-13 12:15",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -321,24 +321,24 @@
       ],
       "max_temp": [
         -4.8,
-        -3.5,
-        4.6,
+        -2.6,
+        4.4,
         6.0,
-        5.1,
-        3.4,
-        3.4
+        5.0,
+        4.7,
+        3.9
       ],
       "min_temp": [
-        -8.4,
-        -6.8,
-        -3.7,
-        3.4,
-        2.3,
-        1.7,
-        2.0
+        -7.9,
+        -7.3,
+        -2.6,
+        3.1,
+        3.1,
+        1.4,
+        1.0
       ]
     },
-    "ai_summary": "(idag): Skidspår nypistat. Ca. 3 km. Välkomna till en fin Söndag. Spår patrullen.\n\n(idag): Nu på morgonen gjorde vi iordning de sista uppe på planen. De går att åka fram till Nelinvallen. Snöproduktionen fortsätter men stör endast något på planen. Skidor till barn finns att låna. Välkomna till Hestra skidarena!",
+    "ai_summary": "(idag): Skidspår nypistat. Ca. 3 km. Välkomna till en fin Söndag. Spår patrullen.\n\n(1 dagar sedan): Nu på morgonen gjorde vi iordning de sista uppe på planen. De går att åka fram till Nelinvallen. Snöproduktionen fortsätter men stör endast något på planen. Skidor till barn finns att låna. Välkomna till Hestra skidarena!",
     "official_url": "https://hestraif.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/boras/hestrastugan",
     "webcam_url": null,
@@ -356,7 +356,7 @@
       },
       {
         "date": "2026-12-12T07:18:00.000Z",
-        "days_ago": 0,
+        "days_ago": 1,
         "text": "Nu på morgonen gjorde vi iordning de sista uppe på planen. De går att åka fram till Nelinvallen. Snöproduktionen fortsätter men stör endast något på planen. Skidor till barn finns att låna. Välkomna till Hestra skidarena!"
       }
     ]
@@ -367,10 +367,10 @@
     "lat": 57.7036,
     "lon": 12.446,
     "status": "Troligen öppet",
-    "snow_depth": "Ingen snö",
-    "temperature": "-9°C",
-    "last_update": "2026-12-12 23:48",
-    "weather": "☀️ Klart",
+    "snow_depth": "1 cm",
+    "temperature": "-5°C",
+    "last_update": "2026-12-13 12:15",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
         "2026-12-13",
@@ -382,25 +382,25 @@
         "2026-12-19"
       ],
       "max_temp": [
-        -4.3,
-        -2.8,
-        5.4,
+        -4.8,
+        -1.9,
+        4.8,
         6.6,
+        5.5,
         5.7,
-        3.9,
-        4.2
+        5.0
       ],
       "min_temp": [
-        -9.6,
-        -7.5,
-        -2.6,
-        4.3,
-        2.8,
-        2.5,
-        2.5
+        -11.1,
+        -8.9,
+        -1.9,
+        3.7,
+        3.9,
+        2.3,
+        1.6
       ]
     },
-    "ai_summary": "(idag): Fortsatt fin skidåkning imorgon söndag något avkortat ca 1 km vändslinga klassiska spår. Vi tillverkar snö för fullt för full längd på spåret snart. Vi stänger spåret helt ca 17 imorgon för att säkra upp befintlig bädd. Välkomna!\n\n(3 dagar sedan): 1,8 km klassiskt vändspår preparerat ikväll Onsdag",
+    "ai_summary": "(idag): Helt ok spår. Väldigt många förstagångsåkare och mammor utan skidor i spåren. Blir svårt att få till träning men väl en fin dag i spåret.\n\n(idag): Fortsatt fin skidåkning imorgon söndag något avkortat ca 1 km vändslinga klassiska spår. Vi tillverkar snö för fullt för full längd på spåret snart. Vi stänger spåret helt ca 17 imorgon för att säkra upp befintlig bädd. Välkomna!",
     "official_url": "https://www.hindasskidklubb.se/startsida",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/harryda/hindas",
     "webcam_url": null,
@@ -412,14 +412,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
+        "date": "2026-12-13T11:15:37.000Z",
+        "days_ago": 0,
+        "text": "Helt ok spår. Väldigt många förstagångsåkare och mammor utan skidor i spåren. Blir svårt att få till träning men väl en fin dag i spåret."
+      },
+      {
         "date": "2026-12-12T16:08:04.000Z",
         "days_ago": 0,
         "text": "Fortsatt fin skidåkning imorgon söndag något avkortat ca 1 km vändslinga klassiska spår. Vi tillverkar snö för fullt för full längd på spåret snart. Vi stänger spåret helt ca 17 imorgon för att säkra upp befintlig bädd. Välkomna!"
-      },
-      {
-        "date": "2026-12-09T21:44:24.000Z",
-        "days_ago": 3,
-        "text": "1,8 km klassiskt vändspår preparerat ikväll Onsdag"
       }
     ]
   }
