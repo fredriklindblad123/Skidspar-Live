@@ -6,9 +6,9 @@
     "lon": 13.4189,
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
-    "temperature": "7°C",
-    "last_update": "2026-12-26 14:44",
-    "weather": "☁️ Mulet",
+    "temperature": "8°C",
+    "last_update": "2026-12-26 19:57",
+    "weather": "🌧️ Lätt duggregn",
     "forecast": {
       "dates": [
         "2026-12-26",
@@ -21,24 +21,24 @@
       ],
       "max_temp": [
         7.8,
-        7.0,
-        5.7,
-        4.2,
-        4.1,
-        2.8,
-        1.5
+        6.8,
+        5.8,
+        4.6,
+        4.0,
+        2.9,
+        1.2
       ],
       "min_temp": [
         5.1,
         3.3,
-        2.4,
-        2.2,
-        2.2,
+        2.6,
+        1.5,
         1.0,
-        -0.2
+        0.8,
+        0.4
       ]
     },
-    "ai_summary": "(idag): Idag‌​​‌​​‌‌‌​‌‌‌‌​​​​‌​​​​‌‌​​‌‌‌ gäller prepareringen som gjordes inför gårdagen. Spårets längd ca 5 km för klassiskt och fristil. Vi kommer vara sparsamma med preparering kommande dagar pga av de varma temperaturerna. Följ utvecklingen på denna plats.\n\n(1 dagar sedan): Konstsn‌​​‌​​‌‌‌​‌‌‌‌​​​​‌​​​​‌‌​​‌‌‌öspåret nypistat för klassiskt och fristil. Prepareringen genomfördes kvällen/natten till juldagen. Spårets längd ca 5 km.",
+    "ai_summary": "(idag): Idag‌​‌‌‌‌​​​​​​​‌​‌‌‌‌‌​​‌‌‌​​‌​​ gäller prepareringen som gjordes inför gårdagen. Spårets längd ca 5 km för klassiskt och fristil. Vi kommer vara sparsamma med preparering kommande dagar pga av de varma temperaturerna. Följ utvecklingen på denna plats.\n\n(1 dagar sedan): Konstsn‌​‌‌‌‌​​​​​​​‌​‌‌‌‌‌​​‌‌‌​​‌​​öspåret nypistat för klassiskt och fristil. Prepareringen genomfördes kvällen/natten till juldagen. Spårets längd ca 5 km.",
     "official_url": "https://www.ulricehamn.se/uppleva-och-gora/bad-idrott-och-friluftsliv/hallar-och-idrottsanlaggningar/lassalyckan---centrum-for-idrott-och-friluftsliv/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/ulricehamn/lassalyckans-skidstadion",
     "webcam_url": "https://www.ipcamlive.com/66f2c680aac9d",
@@ -55,12 +55,12 @@
       {
         "date": "2026-12-26T05:51:12.000Z",
         "days_ago": 0,
-        "text": "Idag‌​​‌​​‌‌‌​‌‌‌‌​​​​‌​​​​‌‌​​‌‌‌ gäller prepareringen som gjordes inför gårdagen. Spårets längd ca 5 km för klassiskt och fristil. Vi kommer vara sparsamma med preparering kommande dagar pga av de varma temperaturerna. Följ utvecklingen på denna plats."
+        "text": "Idag‌​‌‌‌‌​​​​​​​‌​‌‌‌‌‌​​‌‌‌​​‌​​ gäller prepareringen som gjordes inför gårdagen. Spårets längd ca 5 km för klassiskt och fristil. Vi kommer vara sparsamma med preparering kommande dagar pga av de varma temperaturerna. Följ utvecklingen på denna plats."
       },
       {
         "date": "2026-12-25T05:20:59.000Z",
         "days_ago": 1,
-        "text": "Konstsn‌​​‌​​‌‌‌​‌‌‌‌​​​​‌​​​​‌‌​​‌‌‌öspåret nypistat för klassiskt och fristil. Prepareringen genomfördes kvällen/natten till juldagen. Spårets längd ca 5 km."
+        "text": "Konstsn‌​‌‌‌‌​​​​​​​‌​‌‌‌‌‌​​‌‌‌​​‌​​öspåret nypistat för klassiskt och fristil. Prepareringen genomfördes kvällen/natten till juldagen. Spårets längd ca 5 km."
       }
     ]
   },
@@ -72,7 +72,7 @@
     "status": "Stängt",
     "snow_depth": "Ingen snö",
     "temperature": "8°C",
-    "last_update": "2026-12-26 14:44",
+    "last_update": "2026-12-26 19:58",
     "weather": "🌧️ Lätt duggregn",
     "forecast": {
       "dates": [
@@ -85,22 +85,22 @@
         "2027-01-01"
       ],
       "max_temp": [
-        8.2,
-        7.3,
-        6.7,
-        5.4,
-        4.9,
-        2.6,
-        1.9
+        8.0,
+        7.1,
+        6.6,
+        5.9,
+        4.8,
+        3.3,
+        2.4
       ],
       "min_temp": [
         6.4,
-        4.9,
-        4.5,
-        3.3,
-        2.0,
-        1.1,
-        -0.3
+        4.7,
+        4.4,
+        3.2,
+        2.1,
+        1.4,
+        0.1
       ]
     },
     "ai_summary": "(11 dagar sedan): Från fredag kväll till måndag kväll har snökanonerna gått, och nu ligger fina snöhögar längs Ängen, Upploppet och Tallen. Nästa steg är att lägga ut snön, men vi väntar på en grävmaskin. Vi återkommer när det blir av.",
@@ -129,8 +129,8 @@
     "status": "Öppet",
     "snow_depth": "Konstsnö",
     "temperature": "-4°C",
-    "last_update": "2026-12-26 14:45",
-    "weather": "☁️ Mulet",
+    "last_update": "2026-12-26 19:58",
+    "weather": "🌧️ Lätt duggregn",
     "forecast": {
       "dates": [
         "2026-12-26",
@@ -143,21 +143,21 @@
       ],
       "max_temp": [
         9.0,
-        8.2,
-        7.9,
-        6.4,
-        6.0,
-        3.9,
-        2.9
+        8.1,
+        7.8,
+        7.0,
+        6.1,
+        4.1,
+        3.0
       ],
       "min_temp": [
         7.3,
-        6.2,
-        6.0,
-        4.7,
-        3.4,
-        1.6,
-        0.6
+        6.1,
+        6.1,
+        4.3,
+        3.6,
+        2.4,
+        1.4
       ]
     },
     "ai_summary": "Sammanfattning: Du kan hjälpa andra skidåkare genom att skapa en rapport för Skidome.",
@@ -182,8 +182,8 @@
     "lon": 13.8347,
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
-    "temperature": "9°C",
-    "last_update": "2026-12-26 14:45",
+    "temperature": "8°C",
+    "last_update": "2026-12-26 19:58",
     "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
@@ -198,23 +198,23 @@
       "max_temp": [
         8.8,
         8.0,
-        5.2,
-        4.1,
-        4.4,
-        2.8,
-        1.7
+        5.0,
+        4.3,
+        4.5,
+        3.6,
+        1.6
       ],
       "min_temp": [
         6.5,
-        3.5,
+        3.4,
         3.1,
-        2.2,
-        1.8,
-        0.9,
-        -0.2
+        2.5,
+        1.3,
+        0.5,
+        -0.9
       ]
     },
-    "ai_summary": "(1 dagar sedan): God​​‌‌​​​‌‌​​‌‌​‌​​‌​​‌‌​​​‌‌​​​ fortsättning! Nu på morgonkvisten har vi kört ut och dragit helt färska spår inför dagen. Passa på att åka i fina förhållanden i spåren idag! Inför de kommande dagarna: Enligt prognosen väntas betydligt högre temperaturer, med start imorgon. För att spara på snöbädden och undvika att förstöra underlaget i blidvädret kommer vi troligtvis inte att spåra om de närmaste dagarna. Håll er uppdaterade på skidspår.se för senaste spårstatus. Välkomna!\n\n(4 dagar sedan): Mjuk ”vårsnö” med förvånansvärt bra spårprofil under em. Bra glid och fäste med skins. Dåligt stavfäste, så stora trugor eller extra låånga stavar rekommenderas.",
+    "ai_summary": "(1 dagar sedan): God​​​‌‌‌​​​​​‌‌​‌‌‌‌​‌‌​‌​​‌‌‌​‌ fortsättning! Nu på morgonkvisten har vi kört ut och dragit helt färska spår inför dagen. Passa på att åka i fina förhållanden i spåren idag! Inför de kommande dagarna: Enligt prognosen väntas betydligt högre temperaturer, med start imorgon. För att spara på snöbädden och undvika att förstöra underlaget i blidvädret kommer vi troligtvis inte att spåra om de närmaste dagarna. Håll er uppdaterade på skidspår.se för senaste spårstatus. Välkomna!\n\n(4 dagar sedan): Mjuk ”vårsnö” med förvånansvärt bra spårprofil under em. Bra glid och fäste med skins. Dåligt stavfäste, så stora trugor eller extra låånga stavar rekommenderas.",
     "official_url": "https://billingenskovde.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/skovde/billingen-skovde",
     "webcam_url": "https://webcam.billingen.se/",
@@ -231,7 +231,7 @@
       {
         "date": "2026-12-25T08:31:07.000Z",
         "days_ago": 1,
-        "text": "God​​‌‌​​​‌‌​​‌‌​‌​​‌​​‌‌​​​‌‌​​​ fortsättning! Nu på morgonkvisten har vi kört ut och dragit helt färska spår inför dagen. Passa på att åka i fina förhållanden i spåren idag! Inför de kommande dagarna: Enligt prognosen väntas betydligt högre temperaturer, med start imorgon. För att spara på snöbädden och undvika att förstöra underlaget i blidvädret kommer vi troligtvis inte att spåra om de närmaste dagarna. Håll er uppdaterade på skidspår.se för senaste spårstatus. Välkomna!"
+        "text": "God​​​‌‌‌​​​​​‌‌​‌‌‌‌​‌‌​‌​​‌‌‌​‌ fortsättning! Nu på morgonkvisten har vi kört ut och dragit helt färska spår inför dagen. Passa på att åka i fina förhållanden i spåren idag! Inför de kommande dagarna: Enligt prognosen väntas betydligt högre temperaturer, med start imorgon. För att spara på snöbädden och undvika att förstöra underlaget i blidvädret kommer vi troligtvis inte att spåra om de närmaste dagarna. Håll er uppdaterade på skidspår.se för senaste spårstatus. Välkomna!"
       },
       {
         "date": "2026-12-22T13:19:57.000Z",
@@ -248,8 +248,8 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "8°C",
-    "last_update": "2026-12-26 14:45",
-    "weather": "☁️ Mulet",
+    "last_update": "2026-12-26 19:59",
+    "weather": "🌧️ Lätt duggregn",
     "forecast": {
       "dates": [
         "2026-12-26",
@@ -261,22 +261,22 @@
         "2027-01-01"
       ],
       "max_temp": [
-        8.4,
-        7.6,
-        6.6,
-        4.9,
+        8.3,
+        7.5,
+        6.7,
+        5.6,
         4.6,
-        2.7,
-        1.9
+        3.1,
+        1.4
       ],
       "min_temp": [
         6.1,
-        4.6,
-        3.7,
-        2.6,
-        1.9,
-        1.5,
-        -0.2
+        4.7,
+        3.9,
+        3.0,
+        1.7,
+        0.9,
+        0.5
       ]
     },
     "ai_summary": "(2 dagar sedan): Nyspårat ca 6.00 för er som vill få lite luft innan Tomten kommer. Riktigt God Jul på er🥰✨️\n\n(3 dagar sedan): Nyspårat klassiskt och skate. Vi spårar även julaftons morgon. Sedan får vi se hur vi gör då vi kan se att det blir ytterligare mildare och regn några dagar. Vi får hålla tummarna för att vintern kommer tillbaka. Välkomna och GodJul",
@@ -313,7 +313,7 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "7°C",
-    "last_update": "2026-12-26 14:45",
+    "last_update": "2026-12-26 19:59",
     "weather": "🌧️ Lätt duggregn",
     "forecast": {
       "dates": [
@@ -326,25 +326,25 @@
         "2027-01-01"
       ],
       "max_temp": [
-        7.6,
+        7.5,
         6.5,
-        5.6,
-        4.2,
-        4.2,
-        2.0,
-        1.3
+        5.7,
+        4.6,
+        4.0,
+        2.4,
+        0.8
       ],
       "min_temp": [
         5.3,
         3.6,
-        2.7,
-        1.9,
+        2.9,
+        2.3,
         0.9,
-        0.6,
-        -0.9
+        0.4,
+        -0.1
       ]
     },
-    "ai_summary": "(idag): Ni‌‌​​​​‌​‌​‌‌​​​‌​​‌​​​‌​‌‌​‌‌​ är magiska alla snö o spårfixare på Hestra - såååå bra spår trots allt regn o plusgrader TACK!! Åkte på juldagen och njöt av det fina konstsnöspåret! Liten uppmaning till alla stakåkare- använd stora trugor så förstör ni inte bädden lika snabbt i tövädret…\n\n(idag): Överlag bra spår åkte med stora trugor ger bra stavfäste. Inte mycket skräp i spåret ett litet genomslag i skatebädden i en uppförsbacke ‌‌​​​​‌​‌​‌‌​​​‌​​‌​​​‌​‌‌​‌‌​",
+    "ai_summary": "(idag): Hejsan​​​​​​‌‌​‌​‌​​​​‌​‌‌​‌‌‌‌‌‌​‌​! Det trista regnvädret och blåst kommer tyvärr att fortsätta under natten..😔 Så vi kommer nu under kvällen att lägga igen det klassiska spåret för att skona bädden samt underlätta städning av spåret. Vi siktar på att städa och spåra på nytt imorgon f.m om vädrets makter tillåter! Håll er uppdaterade här för mer info, och tack för er förståelse🙏😊 //Spårpatrullen\n\n(idag): Ni​​​​​​‌‌​‌​‌​​​​‌​‌‌​‌‌‌‌‌‌​‌​ är magiska alla snö o spårfixare på Hestra - såååå bra spår trots allt regn o plusgrader TACK!! Åkte på juldagen och njöt av det fina konstsnöspåret! Liten uppmaning till alla stakåkare- använd stora trugor så förstör ni inte bädden lika snabbt i tövädret…",
     "official_url": "https://hestraif.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/boras/hestrastugan",
     "webcam_url": null,
@@ -356,14 +356,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
-        "date": "2026-12-26T14:37:52.000Z",
+        "date": "2026-12-26T16:23:27.000Z",
         "days_ago": 0,
-        "text": "Ni‌‌​​​​‌​‌​‌‌​​​‌​​‌​​​‌​‌‌​‌‌​ är magiska alla snö o spårfixare på Hestra - såååå bra spår trots allt regn o plusgrader TACK!! Åkte på juldagen och njöt av det fina konstsnöspåret! Liten uppmaning till alla stakåkare- använd stora trugor så förstör ni inte bädden lika snabbt i tövädret…"
+        "text": "Hejsan​​​​​​‌‌​‌​‌​​​​‌​‌‌​‌‌‌‌‌‌​‌​! Det trista regnvädret och blåst kommer tyvärr att fortsätta under natten..😔 Så vi kommer nu under kvällen att lägga igen det klassiska spåret för att skona bädden samt underlätta städning av spåret. Vi siktar på att städa och spåra på nytt imorgon f.m om vädrets makter tillåter! Håll er uppdaterade här för mer info, och tack för er förståelse🙏😊 //Spårpatrullen"
       },
       {
-        "date": "2026-12-26T13:29:40.000Z",
+        "date": "2026-12-26T14:37:52.000Z",
         "days_ago": 0,
-        "text": "Överlag bra spår åkte med stora trugor ger bra stavfäste. Inte mycket skräp i spåret ett litet genomslag i skatebädden i en uppförsbacke ‌‌​​​​‌​‌​‌‌​​​‌​​‌​​​‌​‌‌​‌‌​"
+        "text": "Ni​​​​​​‌‌​‌​‌​​​​‌​‌‌​‌‌‌‌‌‌​‌​ är magiska alla snö o spårfixare på Hestra - såååå bra spår trots allt regn o plusgrader TACK!! Åkte på juldagen och njöt av det fina konstsnöspåret! Liten uppmaning till alla stakåkare- använd stora trugor så förstör ni inte bädden lika snabbt i tövädret…"
       }
     ]
   },
@@ -375,7 +375,7 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "8°C",
-    "last_update": "2026-12-26 14:46",
+    "last_update": "2026-12-26 20:00",
     "weather": "🌧️ Lätt duggregn",
     "forecast": {
       "dates": [
@@ -388,25 +388,25 @@
         "2027-01-01"
       ],
       "max_temp": [
-        8.4,
-        7.3,
+        8.1,
+        7.0,
         6.8,
-        5.3,
+        5.7,
         4.9,
-        2.5,
-        1.8
+        3.3,
+        2.0
       ],
       "min_temp": [
         6.0,
-        4.7,
+        4.5,
         4.1,
-        3.2,
+        3.1,
+        1.9,
         1.5,
-        1.2,
-        -0.2
+        0.4
       ]
     },
-    "ai_summary": "(idag): Nypistat‌​​​‌‌‌​‌‌​‌​​​​​‌‌​‌​​​​​‌​‌​ klassiskt och skate 2,5 km. Barnskidor finns att låna, spåravgift betalas med Swish Välkomna!\n\n(1 dagar sedan): Pistat‌​​​‌‌‌​‌‌​‌​​​​​‌‌​‌​​​​​‌​‌​ nu på förmiddagen klassiskt och skate ca 2,5 km. Välkomna!",
+    "ai_summary": "(idag): 2.5 km spår. Fortfarande bra spårkanter trots vädret. Nära genomslag vid vägövergången och krönet precis innan målområdet. Fantastiskt bra jobbat av Hindås SK!​‌‌​​​‌​‌‌​‌​‌​​​‌‌‌​​‌​​​​​‌‌\n\n(idag): Nypistat​‌‌​​​‌​‌‌​‌​‌​​​‌‌‌​​‌​​​​​‌‌ klassiskt och skate 2,5 km. Barnskidor finns att låna, spåravgift betalas med Swish Välkomna!",
     "official_url": "https://www.hindasskidklubb.se/startsida",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/harryda/hindas",
     "webcam_url": null,
@@ -418,14 +418,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
-        "date": "2026-12-25T22:29:23.000Z",
+        "date": "2026-12-26T18:54:10.000Z",
         "days_ago": 0,
-        "text": "Nypistat‌​​​‌‌‌​‌‌​‌​​​​​‌‌​‌​​​​​‌​‌​ klassiskt och skate 2,5 km. Barnskidor finns att låna, spåravgift betalas med Swish Välkomna!"
+        "text": "2.5 km spår. Fortfarande bra spårkanter trots vädret. Nära genomslag vid vägövergången och krönet precis innan målområdet. Fantastiskt bra jobbat av Hindås SK!​‌‌​​​‌​‌‌​‌​‌​​​‌‌‌​​‌​​​​​‌‌"
       },
       {
-        "date": "2026-12-25T11:32:30.000Z",
-        "days_ago": 1,
-        "text": "Pistat‌​​​‌‌‌​‌‌​‌​​​​​‌‌​‌​​​​​‌​‌​ nu på förmiddagen klassiskt och skate ca 2,5 km. Välkomna!"
+        "date": "2026-12-25T22:29:23.000Z",
+        "days_ago": 0,
+        "text": "Nypistat​‌‌​​​‌​‌‌​‌​‌​​​‌‌‌​​‌​​​​​‌‌ klassiskt och skate 2,5 km. Barnskidor finns att låna, spåravgift betalas med Swish Välkomna!"
       }
     ]
   }
