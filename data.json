@@ -7,38 +7,38 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "4°C",
-    "last_update": "2026-12-28 18:43",
-    "weather": "⛅ Halvklart",
+    "last_update": "2026-12-29 02:49",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        5.6,
-        4.9,
-        4.4,
-        3.5,
-        1.5,
+        4.6,
+        4.2,
+        3.0,
         1.2,
-        -0.9
+        0.4,
+        -0.3,
+        -1.3
       ],
       "min_temp": [
-        2.9,
-        2.5,
-        2.4,
-        0.9,
-        0.1,
-        -1.4,
-        -3.4
+        1.6,
+        1.6,
+        0.8,
+        -0.4,
+        -1.6,
+        -3.2,
+        -4.8
       ]
     },
-    "ai_summary": "(idag): Ingen​​‌‌‌​​​​‌​‌​‌​‌‌​​‌​‌‌​​‌‌‌‌​ preparering har genomförts till idag. Vi återkommer under kvällen beträffande planen för preparering kommande dagar.\n\n(1 dagar sedan): Preparering​​‌‌‌​​​​‌​‌​‌​‌‌​​‌​‌‌​​‌‌‌‌​ genomförd idag tidig morgon för klassiskt och fristil. Kraftledningsdelen ej körd vid denna preparering. När kylan återvänder kommer vi vara tvungna att producera mer snö på de delar vi nu har öppet.",
+    "ai_summary": "(idag): Ingen​​​​​‌​​‌​​​‌​​‌​‌‌‌‌​‌​‌‌‌‌‌‌ preparering har genomförts till idag. Vi återkommer under kvällen beträffande planen för preparering kommande dagar.\n\n(1 dagar sedan): Preparering​​​​​‌​​‌​​​‌​​‌​‌‌‌‌​‌​‌‌‌‌‌‌ genomförd idag tidig morgon för klassiskt och fristil. Kraftledningsdelen ej körd vid denna preparering. När kylan återvänder kommer vi vara tvungna att producera mer snö på de delar vi nu har öppet.",
     "official_url": "https://www.ulricehamn.se/uppleva-och-gora/bad-idrott-och-friluftsliv/hallar-och-idrottsanlaggningar/lassalyckan---centrum-for-idrott-och-friluftsliv/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/ulricehamn/lassalyckans-skidstadion",
     "webcam_url": "https://www.ipcamlive.com/66f2c680aac9d",
@@ -55,12 +55,12 @@
       {
         "date": "2026-12-28T14:38:08.000Z",
         "days_ago": 0,
-        "text": "Ingen​​‌‌‌​​​​‌​‌​‌​‌‌​​‌​‌‌​​‌‌‌‌​ preparering har genomförts till idag. Vi återkommer under kvällen beträffande planen för preparering kommande dagar."
+        "text": "Ingen​​​​​‌​​‌​​​‌​​‌​‌‌‌‌​‌​‌‌‌‌‌‌ preparering har genomförts till idag. Vi återkommer under kvällen beträffande planen för preparering kommande dagar."
       },
       {
         "date": "2026-12-27T05:52:59.000Z",
         "days_ago": 1,
-        "text": "Preparering​​‌‌‌​​​​‌​‌​‌​‌‌​​‌​‌‌​​‌‌‌‌​ genomförd idag tidig morgon för klassiskt och fristil. Kraftledningsdelen ej körd vid denna preparering. När kylan återvänder kommer vi vara tvungna att producera mer snö på de delar vi nu har öppet."
+        "text": "Preparering​​​​​‌​​‌​​​‌​​‌​‌‌‌‌​‌​‌‌‌‌‌‌ genomförd idag tidig morgon för klassiskt och fristil. Kraftledningsdelen ej körd vid denna preparering. När kylan återvänder kommer vi vara tvungna att producera mer snö på de delar vi nu har öppet."
       }
     ]
   },
@@ -71,39 +71,39 @@
     "lon": 12.307,
     "status": "Stängt",
     "snow_depth": "Ingen snö",
-    "temperature": "5°C",
-    "last_update": "2026-12-28 18:43",
+    "temperature": "6°C",
+    "last_update": "2026-12-29 02:49",
     "weather": "⛅ Halvklart",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        6.5,
-        5.7,
-        5.1,
-        3.7,
+        5.8,
+        5.0,
+        3.3,
         1.8,
-        1.8,
-        -1.0
+        1.2,
+        0.2,
+        -0.5
       ],
       "min_temp": [
-        4.5,
-        4.1,
-        3.0,
-        1.2,
-        0.4,
-        -2.3,
-        -4.4
+        3.9,
+        2.6,
+        1.0,
+        -0.8,
+        -1.7,
+        -4.3,
+        -5.2
       ]
     },
-    "ai_summary": "(13 dagar sedan): Från fredag kväll till måndag kväll har snökanonerna gått, och nu ligger fina snöhögar längs Ängen, Upploppet och Tallen. Nästa steg är att lägga ut snön, men vi väntar på en grävmaskin. Vi återkommer när det blir av.",
+    "ai_summary": "(14 dagar sedan): Från fredag kväll till måndag kväll har snökanonerna gått, och nu ligger fina snöhögar längs Ängen, Upploppet och Tallen. Nästa steg är att lägga ut snön, men vi väntar på en grävmaskin. Vi återkommer när det blir av.",
     "official_url": "https://oklandehof.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/harryda/landvetter",
     "webcam_url": null,
@@ -116,7 +116,7 @@
     "ai_comments": [
       {
         "date": "2026-12-14T20:12:30.000Z",
-        "days_ago": 13,
+        "days_ago": 14,
         "text": "Från fredag kväll till måndag kväll har snökanonerna gått, och nu ligger fina snöhögar längs Ängen, Upploppet och Tallen. Nästa steg är att lägga ut snön, men vi väntar på en grävmaskin. Vi återkommer när det blir av."
       }
     ]
@@ -129,35 +129,35 @@
     "status": "Öppet",
     "snow_depth": "Konstsnö",
     "temperature": "-4°C",
-    "last_update": "2026-12-28 18:43",
+    "last_update": "2026-12-29 02:49",
     "weather": "⛅ Halvklart",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        7.6,
-        7.0,
+        6.9,
         6.7,
-        5.1,
-        2.9,
-        2.6,
-        -0.5
+        4.9,
+        2.1,
+        1.4,
+        -0.0,
+        -0.1
       ],
       "min_temp": [
-        5.5,
-        5.7,
-        4.7,
-        2.2,
-        1.4,
-        -1.3,
-        -3.4
+        5.9,
+        4.5,
+        1.7,
+        -0.3,
+        -1.9,
+        -3.7,
+        -5.3
       ]
     },
     "ai_summary": "Sammanfattning: Du kan hjälpa andra skidåkare genom att skapa en rapport för Skidome.",
@@ -180,41 +180,41 @@
     "municipality": "Skövde",
     "lat": 58.4108,
     "lon": 13.8347,
-    "status": "Stängt",
+    "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "3°C",
-    "last_update": "2026-12-28 18:43",
-    "weather": "⛅ Halvklart",
+    "last_update": "2026-12-29 02:49",
+    "weather": "🌤️ Mestadels klart",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        5.6,
         4.2,
-        3.8,
-        2.5,
+        3.7,
+        2.3,
         1.9,
-        1.6,
-        -0.2
+        0.5,
+        -1.0,
+        -1.1
       ],
       "min_temp": [
-        2.7,
-        2.1,
-        1.8,
-        0.3,
-        -0.4,
-        -1.9,
-        -3.3
+        1.9,
+        1.4,
+        0.7,
+        -1.4,
+        -1.4,
+        -2.9,
+        -5.2
       ]
     },
-    "ai_summary": "(idag): I‌​‌​‌​​‌​‌‌‌‌​‌​‌​‌‌​​‌‌​​‌​​​ kväll går Konstsnöracet av stapeln. Från kl. 15.00 är spåren avstängda för preparering och tävling hela kvällen. Öppnar som vanligt tisdag morgon igen.\n\n(idag): P‌​‌​‌​​‌​‌‌‌‌​‌​‌​‌‌​​‌‌​​‌​​​åminner om att idag, måndag 28/12, arrangeras Konstsnöracet på Billingen. Alla spår är därför avstängda för allmänheten kl. 15.00-22.00 idag.",
+    "ai_summary": "(idag): Äntligen lite bättre väder, Nypistat och breddad spårbädd efter kvällens skidtävling. Räkna med isiga spår och hård skate bädd imorgon, nya beslut om nästa omspårning tar vi imorgon. Välkomna!​​​‌‌​​‌‌‌‌​​​​​​‌‌​​‌‌​‌​‌​​‌\n\n(idag): I​​​‌‌​​‌‌‌‌​​​​​​‌‌​​‌‌​‌​‌​​‌ kväll går Konstsnöracet av stapeln. Från kl. 15.00 är spåren avstängda för preparering och tävling hela kvällen. Öppnar som vanligt tisdag morgon igen.",
     "official_url": "https://billingenskovde.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/skovde/billingen-skovde",
     "webcam_url": "https://webcam.billingen.se/",
@@ -229,14 +229,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
-        "date": "2026-12-28T10:28:40.000Z",
+        "date": "2026-12-29T00:16:30.000Z",
         "days_ago": 0,
-        "text": "I‌​‌​‌​​‌​‌‌‌‌​‌​‌​‌‌​​‌‌​​‌​​​ kväll går Konstsnöracet av stapeln. Från kl. 15.00 är spåren avstängda för preparering och tävling hela kvällen. Öppnar som vanligt tisdag morgon igen."
+        "text": "Äntligen lite bättre väder, Nypistat och breddad spårbädd efter kvällens skidtävling. Räkna med isiga spår och hård skate bädd imorgon, nya beslut om nästa omspårning tar vi imorgon. Välkomna!​​​‌‌​​‌‌‌‌​​​​​​‌‌​​‌‌​‌​‌​​‌"
       },
       {
-        "date": "2026-12-28T06:23:59.000Z",
+        "date": "2026-12-28T10:28:40.000Z",
         "days_ago": 0,
-        "text": "P‌​‌​‌​​‌​‌‌‌‌​‌​‌​‌‌​​‌‌​​‌​​​åminner om att idag, måndag 28/12, arrangeras Konstsnöracet på Billingen. Alla spår är därför avstängda för allmänheten kl. 15.00-22.00 idag."
+        "text": "I​​​‌‌​​‌‌‌‌​​​​​​‌‌​​‌‌​‌​‌​​‌ kväll går Konstsnöracet av stapeln. Från kl. 15.00 är spåren avstängda för preparering och tävling hela kvällen. Öppnar som vanligt tisdag morgon igen."
       }
     ]
   },
@@ -248,38 +248,38 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "5°C",
-    "last_update": "2026-12-28 18:44",
+    "last_update": "2026-12-29 02:50",
     "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        6.5,
         5.7,
-        5.4,
-        4.4,
-        1.8,
-        1.4,
-        -1.0
+        5.3,
+        4.1,
+        1.6,
+        0.9,
+        -0.2,
+        -0.9
       ],
       "min_temp": [
-        4.1,
-        3.7,
-        3.3,
-        1.3,
+        2.8,
+        2.8,
+        0.9,
         0.1,
-        -1.3,
-        -4.7
+        -1.8,
+        -4.0,
+        -5.1
       ]
     },
-    "ai_summary": "(idag): Dryga​​​‌​​​‌​‌‌‌​‌​​‌‌​‌​​‌‌​​‌‌‌​ 1,3km rent och riktigt fint snabbt spår ikväll. Rek stora trugor och klister för hårt underlag. Passa på att åka nu!\n\n(1 dagar sedan): Nysp​​​‌​​​‌​‌‌‌​‌​​‌‌​‌​​‌‌​​‌‌‌​årat klassiskt och skate en av slingorna. Upp bakom skidskyttet-brantaborgstenabacken upp-ner hela dubbelriktningen. Ca1.5km . Nu hoppas vi att detta håller tills vi får vinterväder igen/välkomna",
+    "ai_summary": "(idag): Nysp​​‌‌​​​​‌​​‌‌​​​‌​​‌‌‌​​​​‌‌‌‌årat klassiskt och skate på slingan som nu har. 1.5km/ välkomna\n\n(idag): Dryga​​‌‌​​​​‌​​‌‌​​​‌​​‌‌‌​​​​‌‌‌‌ 1,3km rent och riktigt fint snabbt spår ikväll. Rek stora trugor och klister för hårt underlag. Passa på att åka nu!",
     "official_url": "https://www.boras.se/upplevaochgora/friluftslivochnatur/skidspar.4.3aeb29ca158525e982c82ed8.html",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/boras/boras-skidstadion",
     "webcam_url": null,
@@ -294,14 +294,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
-        "date": "2026-12-28T18:42:22.000Z",
+        "date": "2026-12-28T21:19:36.000Z",
         "days_ago": 0,
-        "text": "Dryga​​​‌​​​‌​‌‌‌​‌​​‌‌​‌​​‌‌​​‌‌‌​ 1,3km rent och riktigt fint snabbt spår ikväll. Rek stora trugor och klister för hårt underlag. Passa på att åka nu!"
+        "text": "Nysp​​‌‌​​​​‌​​‌‌​​​‌​​‌‌‌​​​​‌‌‌‌årat klassiskt och skate på slingan som nu har. 1.5km/ välkomna"
       },
       {
-        "date": "2026-12-27T17:33:48.000Z",
-        "days_ago": 1,
-        "text": "Nysp​​​‌​​​‌​‌‌‌​‌​​‌‌​‌​​‌‌​​‌‌‌​årat klassiskt och skate en av slingorna. Upp bakom skidskyttet-brantaborgstenabacken upp-ner hela dubbelriktningen. Ca1.5km . Nu hoppas vi att detta håller tills vi får vinterväder igen/välkomna"
+        "date": "2026-12-28T18:42:22.000Z",
+        "days_ago": 0,
+        "text": "Dryga​​‌‌​​​​‌​​‌‌​​​‌​​‌‌‌​​​​‌‌‌‌ 1,3km rent och riktigt fint snabbt spår ikväll. Rek stora trugor och klister för hårt underlag. Passa på att åka nu!"
       }
     ]
   },
@@ -313,38 +313,38 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "4°C",
-    "last_update": "2026-12-28 18:44",
+    "last_update": "2026-12-29 02:50",
     "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        5.6,
         4.7,
-        4.3,
-        3.3,
-        0.9,
-        0.7,
-        -1.7
+        4.2,
+        3.2,
+        0.8,
+        0.1,
+        -1.0,
+        -1.4
       ],
       "min_temp": [
-        3.2,
-        2.7,
-        2.3,
-        0.5,
-        -0.7,
-        -2.3,
-        -5.0
+        1.9,
+        1.9,
+        0.2,
+        -1.2,
+        -2.2,
+        -4.9,
+        -5.7
       ]
     },
-    "ai_summary": "(idag): Superfina​‌​‌‌​‌‌​​​‌‌​‌​​​​‌​‌‌‌​‌‌‌‌‌ spår på Hestrastugan idag trots både storm och regn de senaste dagarna. Åk dit och njut av en 4km-oas av vinter!\n\n(idag): V​‌​‌‌​‌‌​​​‌‌​‌​​​​‌​‌‌‌​‌‌‌‌‌äldigt bra spår igår med tanke på vädret. Bra jobbat av spårteamet!",
+    "ai_summary": "(idag): De‌‌‌​​​​‌​‌​‌‌​​‌‌‌‌‌‌​​‌‌‌​​‌​ blev en lång kväll. Vi har letat upp lite snö och tjocka på bädden på några ställen. Sedan lagt nya spår och skateyta. Har vi lite tur så fryser de till under natten då blir de fina förhållanden imorgon. Skidor finns att låna för barn. Välkomna till Hestra skidarena.\n\n(idag): Superfina‌‌‌​​​​‌​‌​‌‌​​‌‌‌‌‌‌​​‌‌‌​​‌​ spår på Hestrastugan idag trots både storm och regn de senaste dagarna. Åk dit och njut av en 4km-oas av vinter!",
     "official_url": "https://hestraif.se/",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/boras/hestrastugan",
     "webcam_url": null,
@@ -356,14 +356,14 @@
     "total_track_length_km": 0,
     "ai_comments": [
       {
-        "date": "2026-12-28T16:50:28.000Z",
+        "date": "2026-12-29T01:04:40.000Z",
         "days_ago": 0,
-        "text": "Superfina​‌​‌‌​‌‌​​​‌‌​‌​​​​‌​‌‌‌​‌‌‌‌‌ spår på Hestrastugan idag trots både storm och regn de senaste dagarna. Åk dit och njut av en 4km-oas av vinter!"
+        "text": "De‌‌‌​​​​‌​‌​‌‌​​‌‌‌‌‌‌​​‌‌‌​​‌​ blev en lång kväll. Vi har letat upp lite snö och tjocka på bädden på några ställen. Sedan lagt nya spår och skateyta. Har vi lite tur så fryser de till under natten då blir de fina förhållanden imorgon. Skidor finns att låna för barn. Välkomna till Hestra skidarena."
       },
       {
-        "date": "2026-12-28T09:32:15.000Z",
+        "date": "2026-12-28T16:50:28.000Z",
         "days_ago": 0,
-        "text": "V​‌​‌‌​‌‌​​​‌‌​‌​​​​‌​‌‌‌​‌‌‌‌‌äldigt bra spår igår med tanke på vädret. Bra jobbat av spårteamet!"
+        "text": "Superfina‌‌‌​​​​‌​‌​‌‌​​‌‌‌‌‌‌​​‌‌‌​​‌​ spår på Hestrastugan idag trots både storm och regn de senaste dagarna. Åk dit och njut av en 4km-oas av vinter!"
       }
     ]
   },
@@ -375,38 +375,38 @@
     "status": "Troligen öppet",
     "snow_depth": "Ingen snö",
     "temperature": "5°C",
-    "last_update": "2026-12-28 18:44",
-    "weather": "⛅ Halvklart",
+    "last_update": "2026-12-29 02:51",
+    "weather": "☁️ Mulet",
     "forecast": {
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "max_temp": [
-        6.4,
-        5.4,
-        5.1,
-        3.8,
-        1.7,
-        1.7,
-        -0.7
+        5.6,
+        5.0,
+        3.4,
+        1.5,
+        1.1,
+        -0.1,
+        -0.3
       ],
       "min_temp": [
-        4.3,
-        3.7,
-        2.6,
-        1.2,
-        0.5,
-        -2.3,
-        -4.0
+        3.6,
+        2.2,
+        1.3,
+        -0.3,
+        -1.5,
+        -4.0,
+        -5.3
       ]
     },
-    "ai_summary": "(idag): Nysp‌​‌‌‌​‌​​‌‌‌​​​‌‌‌​‌​‌‌​‌​​‌‌​årat samma sträckning som igår 3 km klassiskt o delvis skate Välkomna!\n\n(1 dagar sedan): Variant‌​‌‌‌​‌​​‌‌‌​​​‌‌‌​‌​‌‌​‌​​‌‌​ på spåret idag då en sektion regnat bort. Fin bädd på spår enligt bild. 3 km klassiskt och delvis skate Visa hänsyn i mötande trafik o ta det försiktigt. Ut o njut!",
+    "ai_summary": "(idag): Nysp‌‌​‌‌‌‌‌‌‌​‌​‌‌​‌‌‌​‌​​​‌​​​​‌årat samma sträckning som igår 3 km klassiskt o delvis skate Välkomna!\n\n(1 dagar sedan): Variant‌‌​‌‌‌‌‌‌‌​‌​‌‌​‌‌‌​‌​​​‌​​​​‌ på spåret idag då en sektion regnat bort. Fin bädd på spår enligt bild. 3 km klassiskt och delvis skate Visa hänsyn i mötande trafik o ta det försiktigt. Ut o njut!",
     "official_url": "https://www.hindasskidklubb.se/startsida",
     "skidspar_url": "https://www.skidspar.se/vastra-gotaland/harryda/hindas",
     "webcam_url": null,
@@ -420,12 +420,12 @@
       {
         "date": "2026-12-28T14:03:00.000Z",
         "days_ago": 0,
-        "text": "Nysp‌​‌‌‌​‌​​‌‌‌​​​‌‌‌​‌​‌‌​‌​​‌‌​årat samma sträckning som igår 3 km klassiskt o delvis skate Välkomna!"
+        "text": "Nysp‌‌​‌‌‌‌‌‌‌​‌​‌‌​‌‌‌​‌​​​‌​​​​‌årat samma sträckning som igår 3 km klassiskt o delvis skate Välkomna!"
       },
       {
         "date": "2026-12-27T14:34:19.000Z",
         "days_ago": 1,
-        "text": "Variant‌​‌‌‌​‌​​‌‌‌​​​‌‌‌​‌​‌‌​‌​​‌‌​ på spåret idag då en sektion regnat bort. Fin bädd på spår enligt bild. 3 km klassiskt och delvis skate Visa hänsyn i mötande trafik o ta det försiktigt. Ut o njut!"
+        "text": "Variant‌‌​‌‌‌‌‌‌‌​‌​‌‌​‌‌‌​‌​​​‌​​​​‌ på spåret idag då en sektion regnat bort. Fin bädd på spår enligt bild. 3 km klassiskt och delvis skate Visa hänsyn i mötande trafik o ta det försiktigt. Ut o njut!"
       }
     ]
   }
